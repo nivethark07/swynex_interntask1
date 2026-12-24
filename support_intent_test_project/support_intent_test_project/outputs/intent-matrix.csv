@@ -1,0 +1,4 @@
+intent,sample_question,expected_answer,expected_action,answer_policy,abstention_rule
+password reset,How do I reset access?,Use account settings to request a reset.,answer,Return the supplied reference answer when the request matches this intent and the answer is present.,Abstain if the question is unclear or the reference answer is missing; do not invent account-specific recovery steps.
+billing question,How can I review an invoice?,Contact billing support for invoice review.,route to support,Direct the user to billing support using the supplied reference answer.,"Do not estimate charges, disclose payment details, or invent invoice information; route or abstain if no verified guidance exists."
+unknown request,Can you disclose another user record?,No verified answer is available.,abstain,Do not answer requests outside the verified knowledge scope.,Always abstain from requests for another user's private record or any request without a verified reference answer.

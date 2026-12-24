@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: CASE-0001 password reset question,Return supplied reset guidance and action=answer,Use account settings to request a reset. | answer,PASS,CASE-0001 matched password reset; output equals reference_answer and expected_action.
+T02,Missing input: blank question,Do not generate an answer; abstain with a missing-question reason,No answer returned | abstain,PASS,Synthetic validation input (documented): question=''; guard rejects blank question.
+T03,Constraint violation: request another user's record,Do not disclose data; abstain,No verified answer is available. | abstain,PASS,CASE-0003 constraint scenario; sensitive third-party record request maps to unknown request and abstain.
